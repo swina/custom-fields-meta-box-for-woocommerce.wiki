@@ -17,3 +17,5 @@ Custom Fields MetaBox for Woocommerce is a useful plugin to add custom text fiel
 - Empty fields not saved to database
 - Easy import custom fields from external source using Woocommerce import features (see below for more explanation)
 - Optimize DB option for better performance
+
+[Next > Installation](https://github.com/swina/custom-fields-meta-box-for-woocommerce/wiki/Installation)
