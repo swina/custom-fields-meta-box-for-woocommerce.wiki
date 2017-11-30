@@ -12,4 +12,5 @@ After activation you will have a new admin menu item Custom Fields MetaBox with 
 * DB Optimize
 * Documentation
 
+[Next > Admin Page](https://github.com/swina/custom-fields-meta-box-for-woocommerce/wiki/Admin-Page)
 
